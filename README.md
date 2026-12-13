@@ -750,3 +750,14 @@ Ethical Status: Three-Law Compliant ✅
 Exploration Status: Ready for First Mission 🚀
 
 </div>
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `1. ULTIMATE COMPREHENSIVE DEEP DIVE: QUEEN-CLASS QUENNE INTEGRATION`
+2. `2. TECHNICAL SPECIFICATION`
+3. `3. TECHNICAL IMPLEMENTATION`
+4. `4. QUEEN-CLASS STARSHIP: COMPREHENSIVE TECHNICAL IMPLEMENTATION PLAN`
+5. `5. WHITEPAPER`
+6. `6. COMPLETE PROJECT PACKAGE`
